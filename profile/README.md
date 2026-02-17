@@ -20,7 +20,7 @@ It includes a backend API, a user storefront, an admin console, and official doc
 
 ## Website
 
-- Official docs: https://dujiaoka.com
+- Official docs: https://dujiao-next.com
 
 ## Community
 
