@@ -13,9 +13,7 @@ It includes a backend API, a user storefront, an admin console, and official doc
 
 ## Open Source Repositories
 
-- API (main project): https://github.com/dujiao-next/dujiao-next
-- User frontend: https://github.com/dujiao-next/user
-- Admin frontend: https://github.com/dujiao-next/admin
+- Main Project: https://github.com/dujiao-next/dujiao-next
 - Documentation: https://github.com/dujiao-next/document
 
 ## Website
